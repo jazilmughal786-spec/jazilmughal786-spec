@@ -14,6 +14,42 @@ I build the systems that connect sales and marketing tools, so leads get enriche
 
 ---
 
+### I'm open to work as a GTM Engineer 🚀
+
+*Posted on LinkedIn · 28 Nov 2026*
+
+I'm open to work as a GTM Engineer. 🚀
+
+Here's what that means in plain words:
+
+Most sales teams already have the tools. Clay for leads. HubSpot for the CRM. Lemlist for outreach. The problem is that none of them talk to each other, so leads go cold between tabs.
+
+I build the systems that connect them.
+
+What I've built so far:  
+🔹 A Clay → HubSpot → Lemlist pipeline in n8n that cleans, deduplicates and queues leads every weekday  
+🔹 A lead routing system that scores every lead from 0 to 100 and explains why  
+🔹 A support inbox workflow that puts urgent customers first and drafts replies for a human to approve  
+🔹 An invoice workflow that reads PDFs, blocks duplicates and flags anything over the approval limit  
+🔹 A churn-prevention workflow using data from PostHog, Zendesk and Stripe
+
+What I can help your team with:  
+→ CRM setup and cleanup (HubSpot)  
+→ Lead enrichment and data pipelines  
+→ Cold email and LinkedIn outbound systems  
+→ Automation with n8n, APIs and webhooks  
+→ AI agents and MCP workflows built with Claude Code
+
+I'm based in Rawalpindi and open to remote, on-site or hybrid roles, plus freelance projects.
+
+If you're hiring a GTM Engineer, or know a team that is drowning in tools but short on results, I'd be grateful for an intro or a share. 🙏
+
+My DMs are open.
+
+#OpenToWork #GTMEngineering #GTMEngineer #n8n #HubSpot #Clay #RevOps #Hiring
+
+---
+
 ### Should a GTM engineer know how to code?
 
 *Posted on LinkedIn · 28 Nov 2026*
@@ -74,36 +110,6 @@ Thank you for being part of the first 500. Let's go for 1,000 next! 🚀🔥
 What would you like me to post about next? Tell me in the comments 👇
 
 #GTMEngineering #LinkedInGrowth #Milestone #SalesAutomation #Grateful #KeepBuilding
-
----
-
-### Why do most AI SDR tools disappoint?
-
-*Posted on LinkedIn · 28 Nov 2026*
-
-Why do so many companies try an AI SDR tool and quit after 3 months?  
-It's rarely the AI's fault.
-
-Here's what usually happens:  
-→ They feed it an old, unverified list  
-→ They give it no real reason to contact anyone  
-→ They let it send without a human checking  
-→ They measure emails sent instead of meetings booked
-
-So the AI writes polite, generic emails to the wrong people at the wrong time.
-
-A GTM engineer starts somewhere else:  
-Clean, verified data  
-A real signal for each account  
-Rules the AI can't break  
-A human approving before anything goes out
-
-AI doesn't fix a weak outbound process.  
-It makes a weak process louder.
-
-Have you tried an AI SDR tool? What happened?
-
-#AI #AISDR #Outbound #GTMEngineering #SalesAutomation
 
 ---
 
